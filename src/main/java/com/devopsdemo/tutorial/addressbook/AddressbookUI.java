@@ -17,7 +17,7 @@ import com.devopsdemo.tutorial.addressbook.backend.ContactService;
 @Route("/")
 public class AddressbookUI extends VerticalLayout {
 
-    final TextField filter = new TextField("Filter contacts...");
+    final TextField filter = new TextField("Filtering contacts...");
     final Grid<Contact> contactList = new Grid<>(Contact.class);
     final Button newContact = new Button("Add New contact");
     final ContactForm contactForm = new ContactForm();
